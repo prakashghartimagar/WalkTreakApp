@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Walk.api")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+953dc70b0849cd833bfd8301084021485002bf02")]
 [assembly: System.Reflection.AssemblyProductAttribute("Walk.api")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Walk.api")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
